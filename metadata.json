@@ -1,0 +1,5 @@
+{
+  "name": "开发者工具箱",
+  "description": "一个全面的开发者工具套件，包括 URL 编解码、JSON 格式化、文本对比、颜色转换和正则表达式测试。",
+  "requestFramePermissions": []
+}
